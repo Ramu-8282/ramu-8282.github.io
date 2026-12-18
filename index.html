@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#101817">
+  <meta name="description" content="Annam Ramu’s DevOps portfolio. Explore Linux and Docker work, ReleaseFlow CI/CD on AWS EC2, and the roadmap to cloud infrastructure.">
+  <title>Annam Ramu | DevOps Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" type="module"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">&gt;_</span><span>ANNAM RAMU</span></a>
+      <nav aria-label="Main navigation">
+        <a href="#projects">Projects</a>
+        <a href="#roadmap">Roadmap</a>
+        <a href="#skills">Skills</a>
+        <a href="#about">About</a>
+      </nav>
+      <a class="header-github" href="https://github.com/Ramu-8282">GitHub <span class="external-icon" aria-hidden="true"></span></a>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero container" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span>AWS DevOps portfolio</p>
+        <h1 id="hero-title">Annam Ramu</h1>
+        <p class="hero-subtitle">From service desk to DevOps.</p>
+        <p class="hero-description">I’m building on service desk troubleshooting with Linux and Docker labs, then applying those skills to automated delivery on AWS.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Explore projects</a>
+          <a class="button button-secondary" href="#roadmap">View roadmap</a>
+        </div>
+      </div>
+      <aside class="hero-panel" aria-labelledby="progress-title">
+        <div class="panel-header"><h2 id="progress-title"><span class="prompt" aria-hidden="true">&gt;_</span> AWS project track</h2></div>
+        <ul class="progress-list" role="list">
+          <li><a href="#projects" data-open-project="linux" aria-haspopup="dialog"><span class="progress-marker marker-documented"></span><span class="progress-title">Linux foundations</span><span class="progress-status">On GitHub</span></a></li>
+          <li><a href="#projects" data-open-project="docker" aria-haspopup="dialog"><span class="progress-marker marker-documented"></span><span class="progress-title">Docker labs</span><span class="progress-status">On GitHub</span></a></li>
+          <li><a href="#projects" data-open-project="releaseflow" aria-haspopup="dialog"><span class="progress-marker marker-documented"></span><span class="progress-title">ReleaseFlow CI/CD</span><span class="progress-status">On GitHub</span></a></li>
+          <li><a href="#projects" data-open-project="jenkins" aria-haspopup="dialog"><span class="progress-marker marker-current"></span><span class="progress-title">Quality-gated Java delivery</span><span class="progress-status current-text">In progress</span></a></li>
+          <li><a href="#roadmap"><span class="progress-marker"></span><span class="progress-title">Terraform, ECR &amp; EC2</span><span class="progress-status">Planned</span></a></li>
+        </ul>
+      </aside>
+    </section>
+    <section class="projects-section content-section" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section-heading">
+          <h2 id="projects-title">Projects and case studies</h2>
+          <p>Filter by technology and skill to find a case study or roadmap milestone.</p>
+        </div>
+        <article class="featured-study" id="releaseflow-case-study" aria-labelledby="releaseflow-feature-title">
+          <div>
+            <p class="project-stage">Verified CI/CD lab</p>
+            <h3 id="releaseflow-feature-title">ReleaseFlow CI/CD on AWS EC2</h3>
+            <p>Seven Jenkins stages passed in the recorded end-to-end lab run, from GitHub checkout through Docker Hub publishing and deployment verification on EC2.</p>
+          </div>
+          <button class="button button-secondary" type="button" data-open-project="releaseflow" aria-haspopup="dialog">Read the case study</button>
+        </article>
+        <div class="project-controls">
+          <div class="technology-filter">
+            <span class="control-label" id="technology-label">Technology</span>
+            <div class="filter-chips" id="technology-filters" role="group" aria-labelledby="technology-label"></div>
+          </div>
+          <div class="skill-filter">
+            <label class="control-label" for="skill-filter">Skill</label>
+            <select id="skill-filter"></select>
+          </div>
+        </div>
+        <div class="results-bar"><p id="result-count" role="status"></p><button class="text-button" id="clear-filters" type="button" hidden>Clear filters</button></div>
+        <div class="project-grid" id="project-grid"></div>
+        <noscript><p>Enable JavaScript to use project filters and case studies. The Linux and Docker projects are also available on <a href="https://github.com/Ramu-8282">GitHub</a>.</p></noscript>
+      </div>
+    </section>
+    <section class="content-section roadmap-section" id="roadmap" aria-labelledby="roadmap-title">
+      <div class="container roadmap-layout">
+        <div class="section-heading">
+          <p class="eyebrow"><span></span>AWS roadmap</p>
+          <h2 id="roadmap-title">From local labs to cloud operations</h2>
+          <p>The core path leads to a versioned release on EC2. Kubernetes and monitoring extend the work into orchestration and operations.</p>
+        </div>
+        <ol class="roadmap-list" id="roadmap-list"></ol>
+      </div>
+    </section>
+    <section class="content-section" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <div class="section-heading">
+          <h2 id="skills-title">Skills in practice</h2>
+          <p>Select a skill to see the relevant work and roadmap entries.</p>
+        </div>
+        <div class="skills-grid" id="skills-grid"></div>
+      </div>
+    </section>
+    <section class="content-section about-section" id="about" aria-labelledby="about-title">
+      <div class="container about-layout">
+        <div class="section-heading">
+          <p class="eyebrow"><span></span>About</p>
+          <h2 id="about-title">My move into DevOps</h2>
+        </div>
+        <div class="about-copy">
+          <p>I’m Annam Ramu, a service desk support professional in Hyderabad. In support, I troubleshoot across operating systems, help users work through access and connectivity issues, and document the steps that resolve a ticket.</p>
+          <p>I’m bringing that same approach to DevOps. I use Linux and Docker labs to practice reproducing a problem, and I’ve verified an automated Jenkins deployment on EC2 in my ReleaseFlow lab. I’m now building toward infrastructure as code, quality gates, and repeatable rollback.</p>
+          <div class="about-links">
+            <a class="button button-secondary" href="https://github.com/Ramu-8282">GitHub profile <span class="external-icon" aria-hidden="true"></span></a>
+            <a class="button button-secondary" href="https://www.linkedin.com/in/ramu-a-2171a8229/">LinkedIn profile <span class="external-icon" aria-hidden="true"></span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner"><span class="brand"><span class="brand-mark" aria-hidden="true">&gt;_</span>Annam Ramu</span><a href="#top">Back to top</a></div>
+  </footer>
+  <dialog id="project-dialog" aria-labelledby="detail-title">
+    <button class="dialog-close" id="close-detail" type="button" aria-label="Close project details" autofocus>×</button>
+    <div id="project-detail"></div>
+  </dialog>
+</body>
+</html>
